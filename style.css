@@ -1,4 +1,4 @@
-.tabs {
+.tabs a {
     display: flex;
     padding: 10vh;
     flex: 1;
@@ -11,11 +11,16 @@
     border: 3px solid black;
 }
 
-body {
+.imp {
+    color: red;
+}
+
+.tabs {
     display: flex;
     justify-content: space-around;
+    width: 100%;
 }
 
 a {
-    color: black;
+    color: purple;
 }
