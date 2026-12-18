@@ -1,1 +1,12 @@
+.tabs {
+    display: flex;
+    align-items: center;
+    padding: 5%;
+    height: 20px;
+    background-color: green;
+}
 
+body {
+    display: flex;
+    justify-content: space-around;
+}
